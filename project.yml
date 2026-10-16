@@ -1,0 +1,40 @@
+name: toasterie-ios
+options:
+  bundleIdPrefix: com.avidan
+  deploymentTarget:
+    iOS: "27.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  toasterie-ios:
+    type: application
+    platform: iOS
+    sources: [App, Views, ViewModels, Models, Services]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.avidan.toasterie
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        TARGETED_DEVICE_FAMILY: "1"
+  toasterie-iosTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests]
+    dependencies:
+      - target: toasterie-ios
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.avidan.toasterie.tests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  toasterie-ios:
+    build:
+      targets:
+        toasterie-ios: all
+    test:
+      targets: [toasterie-iosTests]
