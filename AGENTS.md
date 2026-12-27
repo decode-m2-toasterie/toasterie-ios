@@ -13,3 +13,8 @@ La documentation à jour vit dans Notion.
 5. [Pilotage](https://app.notion.com/p/431a3921157a814e9ba1f08001cf7fc2) — [Décisions](https://app.notion.com/p/431a3921157a81db9398d8fead8600dd), [Questions ouvertes](https://app.notion.com/p/431a3921157a81fbbdfee811eefb10e2)
 
 Lire ces pages dans Notion avant d’écrire du code métier. La bienveillance prime. En cas d’écart avec le Figma ou le code, alerter d’abord le développeur.
+
+## Commits
+
+- Un commit par fonctionnalité.
+- Messages de commit en anglais.
